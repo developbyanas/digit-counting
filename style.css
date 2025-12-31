@@ -1,0 +1,159 @@
+div.one {
+    border: 5px solid yellowgreen;
+    width: 20em;
+    height: 20em;
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+    margin-bottom: 2px;
+    display: inline-block;
+}
+
+
+div.two {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-left: none;
+
+}
+
+
+div.two-2 {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-right: none;
+    margin-bottom: 1em;
+}
+
+div.three {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-left: none;
+}
+
+div.three-2 {
+
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-left: none;
+    margin-bottom: 1em;
+}
+
+div.four {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-top: none;
+
+}
+
+div.four-2 {
+
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-left: none;
+    border-bottom: none;
+    margin-bottom: 1em;
+
+}
+
+div.five {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-right: none;
+}
+
+div.five-2 {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-left: none;
+    margin-bottom: 1em;
+}
+
+div.six {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-right: none;
+}
+
+div.six-2 {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    margin-bottom: 1em;
+}
+
+div.seven {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-left: none;
+    border-bottom: none;
+}
+
+div.seven-2 {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-top: none;
+    border-left: none;
+    border-bottom: none;
+    margin-bottom: 1em;
+}
+
+div.eight {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+}
+
+div.eight-2 {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    margin-bottom: 1em;
+}
+
+div.nine {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+
+}
+
+div.nine-2 {
+    border: 5px solid yellowgreen;
+    width: 10em;
+    height: 10em;
+    border-top: none;
+    border-left: none;
+    border-bottom: none;
+    margin-bottom: 1em;
+}
+
+div.ten {
+    border: 5px solid yellowgreen;
+    width: 20em;
+    height: 20em;
+    border-top: none;
+    border-left: none;
+    border-bottom: none;
+    display: inline-block;
+    margin-right: 2em;
+
+}
+
+div.ten-2 {
+    border: 5px solid yellowgreen;
+    width: 20em;
+    height: 20em;
+    display: inline-block;
+}
